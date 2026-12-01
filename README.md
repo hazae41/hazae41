@@ -60,6 +60,7 @@
 ## General stuff
 
 ### My meta-programming libraries
+- 🟢 [TSCousin](https://github.com/hazae41/tscousin) / TypeScript paths and extensions rewriter
 - 🟢 [Phobos](https://github.com/hazae41/phobos) / Modern and minimalist testing library for the web
 - 🟢 [Deimos](https://github.com/hazae41/deimos) / Modern and minimalist benchmarking library for the web
 - 🟢 [Saumon](https://github.com/hazae41/saumon) / Ultra simple macro system for the web
